@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:600px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:32px;
+    color:#333;
+}
+
+#themeBtn{
+    border:none;
+    background:#333;
+    color:white;
+    padding:10px 14px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.task-input{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.task-input input{
+    flex:1;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.task-input button{
+    padding:12px 20px;
+    border:none;
+    background:#4facfe;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.search-box{
+    margin-bottom:15px;
+}
+
+.search-box input{
+    width:100%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.filters{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filter-btn{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#ddd;
+    font-size:15px;
+}
+
+.filter-btn.active{
+    background:#4facfe;
+    color:white;
+}
+
+#taskList{
+    list-style:none;
+}
+
+.task{
+    background:#f4f4f4;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.task.completed span{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.task-actions button{
+    border:none;
+    padding:7px 10px;
+    margin-left:5px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.complete-btn{
+    background:green;
+    color:white;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+}
+
+.dark{
+    background:#1e1e1e;
+}
+
+.dark .container{
+    background:#2b2b2b;
+    color:white;
+}
+
+.dark input{
+    background:#444;
+    color:white;
+    border:1px solid #555;
+}
+
+.dark .task{
+    background:#444;
+}

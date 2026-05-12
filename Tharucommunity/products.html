@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Tharu Heritage Marketplace</title>
+
+  <link rel="stylesheet" href="products.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+  <div class="logo">
+    🌿 Tharu Market
+  </div>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="sell.html">Sell</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+
+</nav>
+
+<!-- HERO -->
+<section class="product-hero">
+
+  <h1>Explore Traditional Tharu Products</h1>
+
+  <p>
+    Buy handmade ornaments, dresses and accessories.
+  </p>
+
+</section>
+
+<!-- SEARCH + FILTER -->
+<section class="filters">
+
+  <input type="text"
+  id="searchInput"
+  placeholder="Search products..."
+  onkeyup="searchProducts()">
+
+  <button onclick="filterCategory('all')">
+    All
+  </button>
+
+  <button onclick="filterCategory('dress')">
+    Dresses
+  </button>
+
+  <button onclick="filterCategory('ornament')">
+    Ornaments
+  </button>
+
+  <button onclick="filterCategory('accessory')">
+    Accessories
+  </button>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section">
+
+  <div class="product-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card"
+    data-category="dress"
+    onclick="openPopup(
+    'Traditional Tharu Dress',
+    'Rs. 1500',
+    'Beautiful handmade Tharu cultural dress.',
+    'photo/tharucommunity.jpeg'
+    )">
+
+      <div class="product-image">
+        <img src="photo/tharucommunity.jpeg">
+      </div>
+
+      <div class="product-info">
+
+        <h3>Traditional Dress</h3>
+
+        <p class="price">Rs. 1500</p>
+
+        <div class="rating">
+          ⭐⭐⭐⭐⭐
+        </div>
+
+        <button onclick="event.stopPropagation(); addToCart('Traditional Dress',1500)">
+          🛒 Add to Cart
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card"
+    data-category="ornament"
+    onclick="openPopup(
+    'Silver Ornament',
+    'Rs. 800',
+    'Traditional silver ornament for Tharu culture.',
+    'photo/tharucommunity.jpeg'
+    )">
+
+      <div class="product-image">
+        <img src="photo/tharucommunity.jpeg">
+      </div>
+
+      <div class="product-info">
+
+        <h3>Silver Ornament</h3>
+
+        <p class="price">Rs. 800</p>
+
+        <div class="rating">
+          ⭐⭐⭐⭐☆
+        </div>
+
+        <button onclick="event.stopPropagation(); addToCart('Silver Ornament',800)">
+          🛒 Add to Cart
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card"
+    data-category="accessory"
+    onclick="openPopup(
+    'Handmade Bag',
+    'Rs. 500',
+    'Stylish handmade Tharu bag.',
+    'photo/tharucommunity.jpeg'
+    )">
+
+      <div class="product-image">
+        <img src="photo/tharucommunity.jpeg">
+      </div>
+
+      <div class="product-info">
+
+        <h3>Handmade Bag</h3>
+
+        <p class="price">Rs. 500</p>
+
+        <div class="rating">
+          ⭐⭐⭐⭐⭐
+        </div>
+
+        <button onclick="event.stopPropagation(); addToCart('Handmade Bag',500)">
+          🛒 Add to Cart
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+
+  <div class="popup-content">
+
+    <span class="close"
+    onclick="closePopup()">
+      &times;
+    </span>
+
+    <img id="popup-img">
+
+    <h2 id="popup-title"></h2>
+
+    <p id="popup-price"></p>
+
+    <p id="popup-desc"></p>
+
+    <button id="popup-cart-btn">
+      Add to Cart
+    </button>
+
+  </div>
+
+</div>
+
+<!-- CART -->
+<button class="cart-btn"
+onclick="toggleCart()">
+🛒 Cart
+</button>
+
+<div class="cart" id="cart">
+
+  <h2>My Cart</h2>
+
+  <ul id="cart-items"></ul>
+
+  <h3>Total: Rs. <span id="total">0</span></h3>
+
+  <button onclick="clearCart()">
+    Clear Cart
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+

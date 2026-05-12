@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tharu Heritage Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- icons -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<div class="cart">
+
+  <h2>🛒 My Cart</h2>
+
+  <ul id="cart-items"></ul>
+<h3>Total: Rs. <span id="total">0</span></h3>
+  
+<button onclick="clearCart()">Clear Cart</button>
+</div>
+</head>
+  
+
+<body>
+  <!-- CART BUTTON -->
+<button class="cart-btn" onclick="toggleCart()">🛒 Cart</button>
+
+<!-- CART DRAWER -->
+
+
+  <ul id="cart-items"></ul>
+
+
+
+</div>
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">🌿 Tharu Market</div>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="sell.html">Sell</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="hero" >
+  <div id="snow"></div>
+  
+
+  <h1>Welcome to Tharu Heritage Marketplace</h1>
+
+  <p>Buy & Sell traditional Tharu ornaments and dresses</p>
+
+  <button>Explore Products</button>
+
+</header>
+
+<!-- CATEGORIES -->
+<section class="categories">
+
+  <h2>Categories</h2>
+
+  <div class="cat-grid">
+  <div class="cat-box">    <button class="cat-btn"
+    onclick="filterCategory('all')">
+    🌿 All
+  </button></div>
+    <div class="cat-box"><button class="cat-btn"
+    onclick="filterCategory('dress')">
+    👗 Dresses
+  </button></div>
+    <div class="cat-box"> <button class="cat-btn"
+    onclick="filterCategory('ornament')">
+    💍 Ornaments
+  </button></div>
+    <div class="cat-box"> <button class="cat-btn"
+    onclick="filterCategory('accessory')">
+    👜 Accessories
+  </button></div>
+
+  </div>
+
+</section>
+
+<div class="search-box">
+
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search products..."
+    onkeyup="searchProducts()"
+  >
+
+</div>
+<!--Add Price filter-->
+<div class="price-filter">
+
+  <input
+    type="number"
+    id="minPrice"
+    placeholder="Min Price"
+  >
+
+  <input
+    type="number"
+    id="maxPrice"
+    placeholder="Max Price"
+  >
+
+  <button onclick="filterByPrice()">
+    Filter
+  </button>
+
+</div>
+<!--product popup-->
+<!-- PRODUCT POPUP -->
+<div class="popup" id="popup">
+
+  <div class="popup-content">
+
+    <span class="close"
+      onclick="closePopup()">
+      &times;
+    </span>
+
+    <img id="popup-img">
+
+    <h2 id="popup-title"></h2>
+
+    <p id="popup-price"></p>
+
+    <p id="popup-desc"></p>
+
+    <button>Add to Cart</button>
+
+  </div>
+
+</div>
+
+
+<!--product container-->
+<div class="product-grid" id="productGrid">
+
+  <div class="product-card">
+    <h3>Tharu Dress</h3>
+    <p>Rs. 1500</p>
+  </div>
+
+  <div class="product-card">
+    <h3>Traditional Ornament</h3>
+    <p>Rs. 800</p>
+  </div>
+
+  <div class="product-card">
+    <h3>Tharu Necklace</h3>
+    <p>Rs. 1200</p>
+  </div>
+
+</div>
+<!-- FEATURED PRODUCTS -->
+<section class="featured">
+
+  <h2>Featured Products</h2>
+
+  <div class="product-grid">
+
+    <div class="product-card" onclick="openPopup">
+        
+      <img src="./photo/achra khadki.jpeg">
+      <h3>Tharu Dress</h3>
+      <p>Rs. 10000</p>
+      <button onclick="addToCart('Tharu Dress', 10000)">Add to Cart</button>
+      <button>Buy</button>
+    </div>
+
+    <div class="product-card">
+      <img src="./photo/hasli jijir.jpeg">
+      <h3>Traditional Ornament</h3>
+      <p>Rs. 150000</p>
+      <button onclick="addToCart('Traditional Ornament', 150000)">Add to Cart</button>
+      <button>Buy</button>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Tharu Heritage Marketplace</p>
+</footer>
+<script src="script.js"></script>
+</body>
+
+
+
+</html>

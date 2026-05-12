@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Seller Dashboard</title>
+
+  <link rel="stylesheet" href="sell.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+  <h2>🌿 Seller Panel</h2>
+
+  <ul>
+    <li>Dashboard</li>
+    <li>Add Product</li>
+    <li>Orders</li>
+    <li>Logout</li>
+  </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+  <h1>Seller Dashboard</h1>
+
+  <!-- PRODUCT FORM -->
+  <div class="product-form">
+
+    <input type="text"
+    id="productName"
+    placeholder="Product Name">
+
+    <input type="number"
+    id="productPrice"
+    placeholder="Price">
+
+    <input type="text"
+    id="productImage"
+    placeholder="Image URL">
+
+    <button onclick="addProduct()">
+      Add Product
+    </button>
+
+  </div>
+
+  <!-- PRODUCT LIST -->
+  <div class="dashboard-products"
+  id="dashboardProducts">
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,326 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:#0f172a;
+  color:white;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{
+  margin-left:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.5),
+  rgba(0,0,0,0.5)),
+  url(./photo/tharucommunity.jpeg);
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+
+  overflow:hidden;
+
+  color:white;
+  text-align:center;
+}
+.hero button{
+  margin-top:20px;
+  padding:10px 20px;
+  background:#38bdf8;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+/* CATEGORIES */
+.categories{
+  padding:60px;
+  text-align:center;
+}
+
+.cat-grid{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-top:20px;
+}
+
+.cat-box{
+  background:#e2e8f0;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* PRODUCTS */
+.featured{
+  padding:60px;
+  text-align:center;
+}
+
+.product-grid{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.product-card{
+  width:200px;
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+.product-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.product-card button{
+  margin-top:10px;
+  padding:8px;
+  background:#38bdf8;
+  border:none;
+  color:white;
+  border-radius:20px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#0f172a;
+  color:white;
+}
+
+
+.cart{
+  position:fixed;
+  right:20px;
+  top:100px;
+  width:250px;
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.cart ul{
+  list-style:none;
+  padding:0;
+}
+
+.cart li{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:10px;
+}
+ 
+/*for snowfall background*/
+/* snow container */
+#snow{
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  overflow:hidden;
+  pointer-events:none;
+}
+
+/* snowflake */
+.snowflake{
+  position:absolute;
+
+  top:-10px;
+
+  background:white;
+
+  border-radius:50%;
+
+  opacity:0.8;
+
+  animation:snowfall linear infinite;
+}
+
+/* animation */
+@keyframes snowfall{
+
+  0%{
+    transform:translateY(-10px);
+  }
+
+  100%{
+    transform:translateY(100vh);
+  }
+}
+
+/*searchbar*/
+.search-box{
+  text-align:center;
+  margin:40px 0;
+}
+
+.search-box input{
+  width:300px;
+  padding:12px;
+  border-radius:25px;
+  border:none;
+  outline:none;
+  font-size:16px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* data price*/
+.price-filter{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.price-filter input{
+  padding:10px;
+  margin:5px;
+  border:none;
+  border-radius:20px;
+  outline:none;
+}
+
+.price-filter button{
+  padding:10px 20px;
+  border:none;
+  background:#38bdf8;
+  color:white;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.cat-btn{
+  padding:15px 25px;
+  border:none;
+  border-radius:15px;
+  cursor:pointer;
+  font-size:18px;
+  background:#e2e8f0;
+  transition:0.3s;
+}
+
+.cat-btn:hover{
+  background:#38bdf8;
+  color:white;
+  transform:translateY(-5px);
+}
+
+/*popup*/
+
+/* popup background */
+.popup{
+  position:fixed;
+  top:0;
+  left:0;
+
+  width:100%;
+  height:100%;
+
+  background:rgba(0,0,0,0.7);
+
+  display:none;
+
+  justify-content:center;
+  align-items:center;
+
+  z-index:1000;
+}
+
+/* popup box */
+.popup-content{
+  background:white;
+  width:350px;
+
+  padding:20px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  position:relative;
+
+  animation:popupAnim 0.3s;
+}
+
+.popup-content img{
+  width:100%;
+  border-radius:15px;
+}
+
+.popup-content h2{
+  margin-top:15px;
+}
+
+.popup-content button{
+  margin-top:15px;
+  padding:10px 20px;
+
+  border:none;
+  background:#38bdf8;
+
+  color:white;
+
+  border-radius:20px;
+
+  cursor:pointer;
+}
+
+/* close button */
+.close{
+  position:absolute;
+  top:10px;
+  right:20px;
+
+  font-size:30px;
+  cursor:pointer;
+}
+
+/* animation */
+@keyframes popupAnim{
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
